@@ -1,0 +1,10 @@
+[package]
+name = "nadai"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = { version = "0.4.46", default-features = false, features = ["std", "serde"] }
+rand = { version = "0.10.5", features = ["chacha"] }
+rand_chacha = "0.10.1"
+serde = { version = "1.0.230", features = ["derive"] }
